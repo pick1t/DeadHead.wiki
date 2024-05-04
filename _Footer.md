@@ -1,1 +1,1 @@
-play.civblock.net
+Play CivBlock Alpha! -> play.civblock.net
