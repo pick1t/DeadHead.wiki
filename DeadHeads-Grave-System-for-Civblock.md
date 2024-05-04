@@ -23,4 +23,5 @@ To put it simply, when a player dies, their head drops at the location containin
 Placeholders:
 
 %deadheads_heads% - # of heads of others you have collected.
+
 %deadheads_reborn% - # of times you have been reborn collecting your own head.
