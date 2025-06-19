@@ -1,7 +1,7 @@
 # **Welcome to the DeadHead wiki!**
 ***
 
-
+Find support for me plugins at:  [Pick's Plugins Discord](https://discord.gg/aUdUenugAP)
 
 DeadHead is a grave plugin for Minecraft Spigot/Paper, designed for the CivBlock Community Server.
 
